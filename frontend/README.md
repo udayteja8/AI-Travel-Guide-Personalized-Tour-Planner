@@ -4,6 +4,7 @@
 **AI Travel Guide**(GlobeTrek my webapp name) is a MERN-based web application that acts as a personal AI-powered travel companion.  
 It helps users plan personalized itineraries based on their travel preferences and explore suggested trips curated using intelligent algorithms and web scraping.
 
+Actually i have not used openai since the api is paid, i have tried different api,but they are not working and all are paid ,since i have used offline version for the itinerary tab.
 The app includes two main sections:
 
 ### 🗺️ Itinerary Builder
